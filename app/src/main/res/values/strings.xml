@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVdocs</string>
+    <string name="default_doc_name">Без названия.txt</string>
+    <string name="unsaved_badge">• Изменён</string>
+
+    <!-- Toolbar labels -->
+    <string name="action_new">Новый</string>
+    <string name="action_open">Открыть</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_save_as">Сохранить как</string>
+    <string name="action_select_mode">Выделить</string>
+    <string name="action_select_mode_active">Выдел. ВКЛ</string>
+    <string name="action_copy">Копировать</string>
+    <string name="action_cut">Вырезать</string>
+    <string name="action_paste">Вставить</string>
+    <string name="action_select_all">Выделить всё</string>
+    <string name="action_undo">Отмена</string>
+    <string name="action_redo">Повтор</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_help">Справка и ответы на вопросы</string>
+
+    <!-- Selection banner -->
+    <string name="selection_banner_title">РЕЖИМ ВЫДЕЛЕНИЯ</string>
+    <string name="selection_banner_count">Выделено: %1$d симв.</string>
+    <string name="selection_banner_hint">Стрелки — расширить  •  ОК — меню  •  НАЗАД — выход</string>
+    <string name="selection_edge_left">Левый край</string>
+    <string name="selection_edge_right">Правый край</string>
+    <string name="action_swap_edge">⇄ Край</string>
+    <string name="action_done">Готово</string>
+    <string name="action_more">Ещё…</string>
+
+    <!-- Context menu -->
+    <string name="ctx_title">Действия с текстом</string>
+    <string name="ctx_copy">Копировать</string>
+    <string name="ctx_cut">Вырезать</string>
+    <string name="ctx_paste">Вставить</string>
+    <string name="ctx_delete">Удалить выделенное</string>
+    <string name="ctx_start_selection">Начать выделение</string>
+    <string name="ctx_stop_selection">Завершить выделение</string>
+    <string name="ctx_swap_edge">Сменить край выделения</string>
+    <string name="ctx_select_word">Выделить слово</string>
+    <string name="ctx_select_line">Выделить строку</string>
+    <string name="ctx_select_all">Выделить всё</string>
+    <string name="ctx_clear_selection">Снять выделение</string>
+    <string name="ctx_undo">Отменить действие</string>
+    <string name="ctx_redo">Повторить действие</string>
+    <string name="ctx_to_toolbar">К панели инструментов</string>
+
+    <!-- Status bar -->
+    <string name="status_counts">Символов: %1$d\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0Слов: %2$d\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0Строк: %3$d</string>
+    <string name="status_cursor">Стр %1$d, Кол %2$d</string>
+    <string name="status_selected">Выделено: %1$d</string>
+    <string name="status_version">Версия %1$s</string>
+    <string name="hint_toolbar">OK — выбрать  •  Вниз — в текст  •  НАЗАД — выход</string>
+    <string name="hint_editor">Стрелки — курсор  •  OK — клавиатура  •  Удержание OK / MENU — меню  •  НАЗАД — к панели</string>
+    <string name="hint_selection">Стрелки — выделить  •  OK — меню  •  НАЗАД — завершить выделение</string>
+
+    <!-- Dialogs -->
+    <string name="unsaved_title">Несохранённые изменения</string>
+    <string name="unsaved_message">В документе «%1$s» есть несохранённые изменения. Сохранить перед продолжением?</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_dont_save">Не сохранять</string>
+    <string name="btn_cancel">Отмена</string>
+    <string name="btn_back">Назад</string>
+    <string name="btn_close">Закрыть</string>
+
+    <!-- Help / FAQ dialog -->
+    <string name="help_title">Как пользоваться приложением TVdocs</string>
+    <string name="help_subtitle">Листайте список стрелками Вверх/Вниз на пульте или аэромышью.</string>
+
+    <!-- Encoding dialog -->
+    <string name="encoding_title">Выбор кодировки файла</string>
+    <string name="encoding_message">Файл не похож на стандартный UTF-8. Выберите вариант, где русский текст читается правильно:</string>
+
+    <!-- Fallback local file picker -->
+    <string name="fallback_open_title">Открыть текстовый файл</string>
+    <string name="fallback_open_empty">В папке Download пока нет текстовых файлов.</string>
+    <string name="fallback_save_title">Сохранить текстовый файл</string>
+    <string name="fallback_save_hint">Введите имя файла (например: заметка)</string>
+    <string name="fallback_note_no_saf">Файлы сохраняются в папку Download в основной памяти</string>
+
+    <!-- Toasts -->
+    <string name="toast_saved">Сохранено: %1$s</string>
+    <string name="toast_saved_in_downloads">Сохранено в Download: %1$s</string>
+    <string name="toast_saved_in_app_folder">Нет доступа к Download — сохранено в папку приложения: %1$s</string>
+    <string name="toast_save_error">Ошибка сохранения: %1$s</string>
+    <string name="toast_open_error">Ошибка открытия: %1$s</string>
+    <string name="toast_copied">Скопировано в буфер обмена</string>
+    <string name="toast_cut">Вырезано в буфер обмена</string>
+    <string name="toast_pasted">Вставлено из буфера обмена</string>
+    <string name="toast_clipboard_empty">Буфер обмена пуст</string>
+    <string name="toast_no_selection">Сначала выделите текст</string>
+    <string name="toast_selection_started">Режим выделения включён — двигайте стрелками</string>
+    <string name="toast_edge_swapped_left">Активен левый край выделения</string>
+    <string name="toast_edge_swapped_right">Активен правый край выделения</string>
+    <string name="toast_selection_cleared">Выделение снято</string>
+    <string name="toast_new_doc">Создан новый документ</string>
+    <string name="toast_opened">Открыт файл: %1$s</string>
+    <string name="toast_invalid_filename">Введите корректное имя файла</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки TVdocs</string>
+    <string name="settings_font_size">Размер шрифта</string>
+    <string name="settings_font_size_desc">Крупный шрифт удобнее читать с расстояния</string>
+    <string name="settings_font_family">Стиль шрифта</string>
+    <string name="settings_font_family_desc">Обычный для заметок, моноширинный для списков и кода</string>
+    <string name="settings_font_normal">Обычный</string>
+    <string name="settings_font_mono">Моноширинный</string>
+    <string name="settings_word_wrap">Перенос длинных строк</string>
+    <string name="settings_word_wrap_desc">Если выключено, длинные строки прокручиваются вправо</string>
+    <string name="settings_theme">Тема оформления</string>
+    <string name="settings_theme_desc">Тёмная комфортна в темноте, светлая при ярком освещении</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_editor_width">Ширина области редактирования</string>
+    <string name="settings_editor_width_desc">Комфортная ширина текста на большом экране телевизора</string>
+    <string name="settings_width_100">Полная (100%)</string>
+    <string name="settings_width_85">Средняя (85%)</string>
+    <string name="settings_width_70">Узкая (70%)</string>
+    <string name="settings_width_50">Компактная (50%)</string>
+    <string name="settings_on">Включён</string>
+    <string name="settings_off">Выключен</string>
+    <string name="settings_autosave_note">Все настройки сохраняются автоматически.</string>
+    <string name="settings_preview_title">Предпросмотр</string>
+    <string name="settings_preview_text">Привет! Это пример текста в TVdocs.</string>
+</resources>

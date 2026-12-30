@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="tvBgRoot" format="color" />
+    <attr name="tvBgSurface" format="color" />
+    <attr name="tvBgEditor" format="color" />
+    <attr name="tvBgButton" format="color" />
+    <attr name="tvBgButtonFocused" format="color" />
+    <attr name="tvBgButtonPressed" format="color" />
+    <attr name="tvBgAccentSoft" format="color" />
+    <attr name="tvBorderSubtle" format="color" />
+    <attr name="tvBorderFocus" format="color" />
+    <attr name="tvBorderSelectMode" format="color" />
+    <attr name="tvTextPrimary" format="color" />
+    <attr name="tvTextSecondary" format="color" />
+    <attr name="tvTextHint" format="color" />
+    <attr name="tvTextSelectionHighlight" format="color" />
+    <attr name="tvAccent" format="color" />
+    <attr name="tvSelectModeAccent" format="color" />
+    <attr name="tvSelectModeBg" format="color" />
+    <attr name="tvUnsavedColor" format="color" />
+    <attr name="tvDangerColor" format="color" />
+    <attr name="tvSettingsBtnBg" format="color" />
+    <attr name="tvSettingsBtnBgFocused" format="color" />
+    <attr name="tvSettingsBtnBorder" format="color" />
+    <attr name="tvSettingsBtnText" format="color" />
+</resources>
