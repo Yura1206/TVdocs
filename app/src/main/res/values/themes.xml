@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TVTextor.Dark" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/dark_bg_root</item>
+        <item name="android:colorBackground">@color/dark_bg_root</item>
+        <item name="colorPrimary">@color/dark_accent</item>
+        <item name="colorPrimaryDark">@color/dark_bg_root</item>
+        <item name="colorAccent">@color/dark_accent</item>
+        <item name="android:textColorPrimary">@color/dark_text_primary</item>
+        <item name="android:textColorSecondary">@color/dark_text_secondary</item>
+        <item name="android:statusBarColor">@color/dark_bg_root</item>
+        <item name="android:navigationBarColor">@color/dark_bg_root</item>
+
+        <item name="tvBgRoot">@color/dark_bg_root</item>
+        <item name="tvBgSurface">@color/dark_bg_surface</item>
+        <item name="tvBgEditor">@color/dark_bg_editor</item>
+        <item name="tvBgButton">@color/dark_bg_button</item>
+        <item name="tvBgButtonFocused">@color/dark_bg_button_focused</item>
+        <item name="tvBgButtonPressed">@color/dark_bg_button_pressed</item>
+        <item name="tvBgAccentSoft">@color/dark_bg_accent_soft</item>
+        <item name="tvBorderSubtle">@color/dark_border_subtle</item>
+        <item name="tvBorderFocus">@color/dark_border_focus</item>
+        <item name="tvBorderSelectMode">@color/dark_border_select_mode</item>
+        <item name="tvTextPrimary">@color/dark_text_primary</item>
+        <item name="tvTextSecondary">@color/dark_text_secondary</item>
+        <item name="tvTextHint">@color/dark_text_hint</item>
+        <item name="tvTextSelectionHighlight">@color/dark_text_selection</item>
+        <item name="tvAccent">@color/dark_accent</item>
+        <item name="tvSelectModeAccent">@color/dark_select_accent</item>
+        <item name="tvSelectModeBg">@color/dark_select_bg</item>
+        <item name="tvUnsavedColor">@color/dark_unsaved</item>
+        <item name="tvDangerColor">@color/dark_danger</item>
+        <item name="tvSettingsBtnBg">@color/dark_settings_btn_bg</item>
+        <item name="tvSettingsBtnBgFocused">@color/dark_settings_btn_bg_focused</item>
+        <item name="tvSettingsBtnBorder">@color/dark_settings_btn_border</item>
+        <item name="tvSettingsBtnText">@color/dark_settings_btn_text</item>
+    </style>
+
+    <style name="Theme.TVTextor.Light" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@color/light_bg_root</item>
+        <item name="android:colorBackground">@color/light_bg_root</item>
+        <item name="colorPrimary">@color/light_accent</item>
+        <item name="colorPrimaryDark">@color/light_bg_root</item>
+        <item name="colorAccent">@color/light_accent</item>
+        <item name="android:textColorPrimary">@color/light_text_primary</item>
+        <item name="android:textColorSecondary">@color/light_text_secondary</item>
+        <item name="android:statusBarColor">@color/light_bg_root</item>
+        <item name="android:navigationBarColor">@color/light_bg_root</item>
+
+        <item name="tvBgRoot">@color/light_bg_root</item>
+        <item name="tvBgSurface">@color/light_bg_surface</item>
+        <item name="tvBgEditor">@color/light_bg_editor</item>
+        <item name="tvBgButton">@color/light_bg_button</item>
+        <item name="tvBgButtonFocused">@color/light_bg_button_focused</item>
+        <item name="tvBgButtonPressed">@color/light_bg_button_pressed</item>
+        <item name="tvBgAccentSoft">@color/light_bg_accent_soft</item>
+        <item name="tvBorderSubtle">@color/light_border_subtle</item>
+        <item name="tvBorderFocus">@color/light_border_focus</item>
+        <item name="tvBorderSelectMode">@color/light_border_select_mode</item>
+        <item name="tvTextPrimary">@color/light_text_primary</item>
+        <item name="tvTextSecondary">@color/light_text_secondary</item>
+        <item name="tvTextHint">@color/light_text_hint</item>
+        <item name="tvTextSelectionHighlight">@color/light_text_selection</item>
+        <item name="tvAccent">@color/light_accent</item>
+        <item name="tvSelectModeAccent">@color/light_select_accent</item>
+        <item name="tvSelectModeBg">@color/light_select_bg</item>
+        <item name="tvUnsavedColor">@color/light_unsaved</item>
+        <item name="tvDangerColor">@color/light_danger</item>
+        <item name="tvSettingsBtnBg">@color/light_settings_btn_bg</item>
+        <item name="tvSettingsBtnBgFocused">@color/light_settings_btn_bg_focused</item>
+        <item name="tvSettingsBtnBorder">@color/light_settings_btn_border</item>
+        <item name="tvSettingsBtnText">@color/light_settings_btn_text</item>
+    </style>
+
+    <style name="TvToolbarButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:minWidth">68dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:layout_marginEnd">6dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:background">@drawable/bg_tv_button</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:focusableInTouchMode">false</item>
+    </style>
+
+    <style name="TvToolbarLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:textColor">?attr/tvTextPrimary</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_marginTop">1dp</item>
+    </style>
+
+    <style name="TvToolbarIcon">
+        <item name="android:layout_width">18dp</item>
+        <item name="android:layout_height">18dp</item>
+        <item name="android:tint">?attr/tvTextPrimary</item>
+    </style>
+
+    <style name="TvDialogTheme" parent="Theme.AppCompat.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimAmount">0.70</item>
+    </style>
+</resources>

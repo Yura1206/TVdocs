@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark TV theme palette: matte graphite with blue accents matching the icon and settings -->
+    <color name="dark_bg_root">#111214</color>
+    <color name="dark_bg_surface">#1C1D20</color>
+    <color name="dark_bg_editor">#16171A</color>
+    <color name="dark_bg_button">#27292D</color>
+    <color name="dark_bg_button_focused">#36393F</color>
+    <color name="dark_bg_button_pressed">#454950</color>
+    <color name="dark_bg_accent_soft">#162A4A</color>
+    <color name="dark_border_subtle">#34363C</color>
+    <color name="dark_border_focus">#D4D4D8</color>
+    <color name="dark_border_select_mode">#3B82F6</color>
+    <color name="dark_text_primary">#F4F4F5</color>
+    <color name="dark_text_secondary">#A1A1AA</color>
+    <color name="dark_text_hint">#6E717A</color>
+    <color name="dark_text_selection">#553B82F6</color>
+    <color name="dark_accent">#60A5FA</color>
+    <color name="dark_select_accent">#60A5FA</color>
+    <color name="dark_select_bg">#132645</color>
+    <color name="dark_unsaved">#60A5FA</color>
+    <color name="dark_danger">#F87171</color>
+    <!-- Settings buttons harmonized with the blue app icon -->
+    <color name="dark_settings_btn_bg">#162D52</color>
+    <color name="dark_settings_btn_bg_focused">#1E4076</color>
+    <color name="dark_settings_btn_border">#2B6CB0</color>
+    <color name="dark_settings_btn_text">#93C5FD</color>
+
+    <!-- Light TV theme palette: warm neutral light gray with blue accents -->
+    <color name="light_bg_root">#E4E4E7</color>
+    <color name="light_bg_surface">#F4F4F5</color>
+    <color name="light_bg_editor">#FFFFFF</color>
+    <color name="light_bg_button">#E4E4E7</color>
+    <color name="light_bg_button_focused">#D4D4D8</color>
+    <color name="light_bg_button_pressed">#A1A1AA</color>
+    <color name="light_bg_accent_soft">#DCEBFC</color>
+    <color name="light_border_subtle">#D4D4D8</color>
+    <color name="light_border_focus">#2563EB</color>
+    <color name="light_border_select_mode">#2563EB</color>
+    <color name="light_text_primary">#18181B</color>
+    <color name="light_text_secondary">#52525B</color>
+    <color name="light_text_hint">#8E8E98</color>
+    <color name="light_text_selection">#4D2563EB</color>
+    <color name="light_accent">#1D4ED8</color>
+    <color name="light_select_accent">#1D4ED8</color>
+    <color name="light_select_bg">#DCEBFC</color>
+    <color name="light_unsaved">#2563EB</color>
+    <color name="light_danger">#DC2626</color>
+    <!-- Settings buttons harmonized with the blue app icon -->
+    <color name="light_settings_btn_bg">#DCEBFC</color>
+    <color name="light_settings_btn_bg_focused">#BFDBFE</color>
+    <color name="light_settings_btn_border">#2563EB</color>
+    <color name="light_settings_btn_text">#1D4ED8</color>
+</resources>
