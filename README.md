@@ -13,6 +13,9 @@
 ### 📥 [Скачать TVdocs.apk (v1.0.0)](https://github.com/Yura1206/TVdocs/releases/latest/download/TVdocs.apk)
 *(Прямая ссылка на загрузку актуальной версии)*
 
+### 💬 [TVdocs на 4PDA](https://4pda.to/forum/index.php?showtopic=1132878)
+*(Пишите свои отзывы, замечания и пожелания!)*
+
 </div>
 
 ---
