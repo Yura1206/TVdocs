@@ -1,7 +1,18 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
 }
+
+val localProps = Properties().apply {
+    val f = rootProject.file("local.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
+fun signingProp(name: String): String? =
+    project.findProperty(name)?.toString()
+        ?: System.getenv(name)
+        ?: localProps.getProperty(name)
 
 android {
     namespace = "com.tvtextor.app"
@@ -17,12 +28,20 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    val releaseKeystore = file("tvtextor-release.jks")
+    val hasReleaseSigning = releaseKeystore.exists() &&
+        !signingProp("TVTEXTOR_STORE_PASSWORD").isNullOrBlank() &&
+        !signingProp("TVTEXTOR_KEY_ALIAS").isNullOrBlank() &&
+        !signingProp("TVTEXTOR_KEY_PASSWORD").isNullOrBlank()
+
     signingConfigs {
-        create("release") {
-            storeFile = file("tvtextor-release.jks")
-            storePassword = project.findProperty("TVTEXTOR_STORE_PASSWORD")?.toString() ?: "tvtextor2026"
-            keyAlias = project.findProperty("TVTEXTOR_KEY_ALIAS")?.toString() ?: "tvtextor"
-            keyPassword = project.findProperty("TVTEXTOR_KEY_PASSWORD")?.toString() ?: "tvtextor2026"
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = releaseKeystore
+                storePassword = signingProp("TVTEXTOR_STORE_PASSWORD")
+                keyAlias = signingProp("TVTEXTOR_KEY_ALIAS")
+                keyPassword = signingProp("TVTEXTOR_KEY_PASSWORD")
+            }
         }
     }
 
@@ -34,7 +53,9 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("release")
+            if (hasReleaseSigning) {
+                signingConfig = signingConfigs.getByName("release")
+            }
         }
         debug {
             isMinifyEnabled = false
